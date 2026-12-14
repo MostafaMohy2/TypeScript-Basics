@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c0644c2d-685b-420a-bc00-9a2c455e3474" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tsconfig.json" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="TypeScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000508261027" />
+      <entry key="S5" value="1.0021051793468942" />
+      <entry key="S10" value="1.0975870610092262" />
+      <entry key="S30" value="2.9792614989045765" />
+      <entry key="S60" value="6.593131542624678" />
+      <entry key="M2" value="12.1812524838156" />
+      <entry key="M5" value="20.95715860883756" />
+      <entry key="M10" value="29.586877684863154" />
+      <entry key="M15" value="38.2539128514403" />
+      <entry key="M30" value="64.00973118380276" />
+      <entry key="H1" value="103.59129411812853" />
+      <entry key="H2" value="158.07695894013966" />
+      <entry key="H4" value="232.63042282536463" />
+      <entry key="D1" value="414.06691542459595" />
+      <entry key="W1" value="474.49341507789853" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="3.975626862972349E-67" />
+      <entry key="S2" value="2.5110271248107477E-17" />
+      <entry key="S5" value="2.2905541417804733E-7" />
+      <entry key="S10" value="4.785973478267865E-4" />
+      <entry key="S30" value="0.07844914516151474" />
+      <entry key="S60" value="0.29938301946380375" />
+      <entry key="M2" value="0.7229398569472141" />
+      <entry key="M5" value="1.717392092356379" />
+      <entry key="M10" value="4.005500195060418" />
+      <entry key="M15" value="7.198356002705262" />
+      <entry key="M30" value="17.47507135458107" />
+      <entry key="H1" value="33.09546164167969" />
+      <entry key="H2" value="52.93853038527781" />
+      <entry key="H4" value="76.88684587686772" />
+      <entry key="D1" value="127.40626218264353" />
+      <entry key="W1" value="143.05982754196722" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="9.724125879816147E-6" />
+      <entry key="MS500" value="0.09944206046936481" />
+      <entry key="S2" value="0.5615553338054529" />
+      <entry key="S5" value="0.7957161443222982" />
+      <entry key="S10" value="0.9824508851362459" />
+      <entry key="S30" value="2.9713052181968234" />
+      <entry key="S60" value="6.798062827193468" />
+      <entry key="M2" value="12.812443003100979" />
+      <entry key="M5" value="22.60740515849123" />
+      <entry key="M10" value="33.54391222787493" />
+      <entry key="M15" value="45.41030237456696" />
+      <entry key="M30" value="81.4493996349025" />
+      <entry key="H1" value="136.65768275790936" />
+      <entry key="H2" value="210.99312232673714" />
+      <entry key="H4" value="309.5010343243815" />
+      <entry key="D1" value="541.4686264027699" />
+      <entry key="W1" value="617.552509827334" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3N3itxzTuUW3KTo4AVpkyaaZXSH" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Node.js.GetMin.ts.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.problem1.ts.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.problem2.ts.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.problem3.ts.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.problem4.ts.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.problem5.ts.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.problem6.ts.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.problem7.ts.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.problem8.ts.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;D:\\ReactProjects\\assignment\\node_modules\\typescript\\lib&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c0644c2d-685b-420a-bc00-9a2c455e3474" name="Changes" comment="" />
+      <created>1796482379898</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796482379898</updated>
+      <workItem from="1796482379903" duration="14262000" />
+      <workItem from="1796507938512" duration="5571000" />
+      <workItem from="1796555407632" duration="12000" />
+      <workItem from="1796555462071" duration="11738000" />
+      <workItem from="1796904497843" duration="841000" />
+      <workItem from="1797078974493" duration="51000" />
+      <workItem from="1797079053143" duration="454000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
